@@ -1,25 +1,25 @@
 # Sapling current status
 
-Automatically regenerated on **2026-11-27** from the aggregate report card. The daily sync commits only this file and pushes committed work; it does not auto-add source, raw results, secrets, databases, or weights.
+Automatically regenerated on **2026-11-28** from the aggregate report card. The daily sync commits only this file and pushes committed work; it does not auto-add source, raw results, secrets, databases, or weights.
 
 - **Core:** v5, **98,584,320 parameters** (98.6M), 512-token context.
-- **Generation:** **1697**.
+- **Generation:** **1709**.
 - **Vocabulary:** 17,663 tokens.
-- **Latest full exam run:** 2026-11-27T00:47:44.
+- **Latest full exam run:** 2026-11-28T08:16:48.
 
 ## Exams
 
 | Exam | Score | Verdict |
 |---|---:|---|
 | Composition | 86/86 | PASS |
-| Affix recall | 24/24 | PASS |
+| Affix recall | 21/24 | FAIL |
 | Recall echo | 12/12 | PASS |
-| Deferral | 9/10 | PASS |
-| Grammar | 47/48 | PASS |
+| Deferral | 10/10 | PASS |
+| Grammar | 48/48 | PASS |
 | Reading | 37/40 | PASS |
-| Long reading (informational) | 17/40 | INFO |
-| Bridge (informational) | 39/86 | INFO |
-| Induction (informational) | 30/2016 | INFO |
+| Long reading (informational) | 18/40 | INFO |
+| Bridge (informational) | 32/86 | INFO |
+| Induction (informational) | 35/2016 | INFO |
 | Owner exam | 0 items | INFO |
 | Writing | 4 samples | INFO |
 | Facts in weights (informational) | 7/7 | INFO |
