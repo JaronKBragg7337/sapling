@@ -110,8 +110,8 @@ any other AI first." The plan and why each choice was made: CHANGELOG "v4", DESI
   shape a copy circuit needs.
 - **Stage B - conversation lessons** (`sapling/talk.py`): OpenAssistant oasst1 (Apache-2.0), databricks-dolly-15k
   (CC BY-SA 3.0) and lessons about who it is **in Jaron's own words only** (control room card "Sapling's own words";
-  the builder's example answers are shown there for reference and never trained on - no AI-written words in its
-  training data), in the chat box's own format with history
+  the builder's example answers are shown there for reference and never trained on; the old 'no AI-written words at all' rule was
+  retired 10/28 and 11/20/2026 - AI-written data is fine when that AI's own terms allow it, only Claude/OpenAI output stays out), in the chat box's own format with history
   (`q : ... a : ... <eos> q : ... a :`), loss on its answers only, with reading + school replay in every batch.
 - **The check that counts:** the same measurements and the same ten chat prompts (`tools/measure_core.py`,
   `tools/chat_samples.py`) before, after Stage A, after Stage B, and after 5 of its own heartbeat consolidations - an

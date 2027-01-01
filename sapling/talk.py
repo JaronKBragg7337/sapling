@@ -114,8 +114,9 @@ def dolly_conversations(path: str = os.path.join(RAW, "databricks-dolly-15k.json
     return out
 
 
-# The questions are prompts (several wordings each); the ANSWERS are the owner's words only (Jaron 10/15 5:26 PM: a clean
-# partnership with AI companies - no AI-written words in Sapling's training data). AI_EXAMPLES are shown on the control
+# The questions are prompts (several wordings each); the ANSWERS are the owner's words only (Jaron 10/15 5:26 PM). The broader
+# 'no AI-written words in training' rule was RETIRED 10/28 + 11/20/2026: AI data is fine when that AI's terms allow it (Kimi
+# trains Sapling); only Claude/OpenAI output stays out. AI_EXAMPLES are shown on the control
 # room next to his text box as reference and are NEVER trained on (DESIGN-CHOICES D26, amended).
 SELF_KEYS = ["name", "maker", "what", "size", "read", "age", "can_do", "memory", "heartbeat", "learn_next"]
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "self_questions.json"), encoding="utf-8") as _self_questions_file:
